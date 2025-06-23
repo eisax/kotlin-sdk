@@ -42,7 +42,6 @@ bin/
 /.nb-gradle/
 
 ### VS Code ###
-.vscode/
 
 ### Mac OS ###
 .DS_Store
@@ -50,3 +49,4 @@ bin/
 ### Node.js ###
 node_modules
 dist
+config.bat
